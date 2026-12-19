@@ -1,0 +1,19 @@
+{
+  "name": "ts-lab",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "private": true,
+  "type": "module",
+"scripts": {
+    "typecheck": "tsc --noEmit",
+    "level1": "node 01-vocab-flashcard/index.ts",
+    "level2": "node 02-cidr-helper/index.ts",
+    "level3": "node 03-dca-simulator/index.ts",
+    "level4": "node 04-typed-fetch/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
